@@ -1,0 +1,503 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{38B1E3CC-A43B-493B-BF9D-8A9D00C92F8E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GPB_PKDUYKHANG</RootNamespace>
+    <AssemblyName>GPB_PKDUYKHANG</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationIcon>Chemistry_laboratory.ico</ApplicationIcon>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AForge, Version=2.2.5.0, Culture=neutral, PublicKeyToken=c1db6ff4eaa06aeb, processorArchitecture=MSIL" />
+    <Reference Include="AForge.Video, Version=2.2.5.0, Culture=neutral, PublicKeyToken=cbfb6e07d173c401, processorArchitecture=MSIL" />
+    <Reference Include="AForge.Video.DirectShow, Version=2.2.5.0, Culture=neutral, PublicKeyToken=61ea4348d43881b7, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Charts.v11.1.Core, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.PivotGrid.v11.1.Core, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v11.1.Core, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.RichEdit.v11.1.Core, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraLayout.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraNavBar.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPivotGrid.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraRichEdit.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraVerticalGrid.v11.1, Version=11.1.8.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DShowNET, Version=1.0.0.1, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="Newtonsoft.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL" />
+    <Reference Include="System">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.configuration">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Web.Extensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Deployment">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Uit, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DeviceSelector.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="dsXacNhan.cs">
+      <DependentUpon>dsXacNhan.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="dsXacNhan.designer.cs">
+      <DependentUpon>dsXacNhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dsXacNhan1.Designer.cs">
+      <DependentUpon>dsXacNhan.xsd</DependentUpon>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Filters.cs" />
+    <Compile Include="frmBaoCaoThuLaoXN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBaoCaoThuLaoXN.designer.cs">
+      <DependentUpon>frmBaoCaoThuLaoXN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBaoCaoThuLao_GPB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBaoCaoThuLao_GPB.designer.cs">
+      <DependentUpon>frmBaoCaoThuLao_GPB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmChupHinh_AF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmChupHinh_AF.designer.cs">
+      <DependentUpon>frmChupHinh_AF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmChupHinh_DS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmChupHinh_DS.designer.cs">
+      <DependentUpon>frmChupHinh_DS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDaTiepNhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDaTiepNhan.designer.cs">
+      <DependentUpon>frmDaTiepNhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDoiMatKhau.designer.cs">
+      <DependentUpon>frmDoiMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFromMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFromMain.designer.cs">
+      <DependentUpon>frmFromMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKetQuaFNA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKetQuaFNA.designer.cs">
+      <DependentUpon>frmKetQuaFNA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKetQuaGPB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKetQuaGPB.designer.cs">
+      <DependentUpon>frmKetQuaGPB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKQTeBaoPAP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKQTeBaoPAP.designer.cs">
+      <DependentUpon>frmKQTeBaoPAP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKQTeBaoPAP_1024.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKQTeBaoPAP_1024.designer.cs">
+      <DependentUpon>frmKQTeBaoPAP_1024.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTiepNhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTiepNhan.designer.cs">
+      <DependentUpon>frmTiepNhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUser.designer.cs">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Login.designer.cs">
+      <DependentUpon>frm_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_MayIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_MayIn.designer.cs">
+      <DependentUpon>frm_MayIn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_ThemBsCD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_ThemBsCD.designer.cs">
+      <DependentUpon>frm_ThemBsCD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_ThemDVGui.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_ThemDVGui.designer.cs">
+      <DependentUpon>frm_ThemDVGui.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_VietTat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_VietTat.designer.cs">
+      <DependentUpon>frm_VietTat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FTPDownloader.cs" />
+    <Compile Include="hensu.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="DeviceSelector.resx">
+      <DependentUpon>DeviceSelector.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBaoCaoThuLaoXN.resx">
+      <DependentUpon>frmBaoCaoThuLaoXN.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBaoCaoThuLao_GPB.resx">
+      <DependentUpon>frmBaoCaoThuLao_GPB.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmChupHinh_AF.resx">
+      <DependentUpon>frmChupHinh_AF.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmChupHinh_DS.resx">
+      <DependentUpon>frmChupHinh_DS.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDaTiepNhan.resx">
+      <DependentUpon>frmDaTiepNhan.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDoiMatKhau.resx">
+      <DependentUpon>frmDoiMatKhau.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFromMain.resx">
+      <DependentUpon>frmFromMain.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKetQuaFNA.resx">
+      <DependentUpon>frmKetQuaFNA.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKetQuaGPB.resx">
+      <DependentUpon>frmKetQuaGPB.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKQTeBaoPAP.resx">
+      <DependentUpon>frmKQTeBaoPAP.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKQTeBaoPAP_1024.resx">
+      <DependentUpon>frmKQTeBaoPAP_1024.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTiepNhan.resx">
+      <DependentUpon>frmTiepNhan.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUser.resx">
+      <DependentUpon>frmUser.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Login.resx">
+      <DependentUpon>frm_Login.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_MayIn.resx">
+      <DependentUpon>frm_MayIn.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_ThemBsCD.resx">
+      <DependentUpon>frm_ThemBsCD.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_ThemDVGui.resx">
+      <DependentUpon>frm_ThemDVGui.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_VietTat.resx">
+      <DependentUpon>frm_VietTat.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rptBCThuLao_KQ_CT.resx">
+      <DependentUpon>rptBCThuLao_KQ_CT.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rptBCThuLao_TH.resx">
+      <DependentUpon>rptBCThuLao_TH.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rptBCThuLao_XN_CT.resx">
+      <DependentUpon>rptBCThuLao_XN_CT.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rptBCTT_XN_CT.resx">
+      <DependentUpon>rptBCTT_XN_CT.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rptKQFNA.resx">
+      <DependentUpon>rptKQFNA.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rptKQPAP.resx">
+      <DependentUpon>rptKQPAP.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rptPhieuKQ.resx">
+      <DependentUpon>rptPhieuKQ.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="XtraReport1.resx">
+      <DependentUpon>XtraReport1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.config" />
+    <None Include="dsXacNhan.xsc">
+      <DependentUpon>dsXacNhan.xsd</DependentUpon>
+    </None>
+    <None Include="dsXacNhan.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsXacNhan1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="dsXacNhan.xss">
+      <DependentUpon>dsXacNhan.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="rptBCThuLao_KQ_CT.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="rptBCThuLao_KQ_CT.designer.cs">
+      <DependentUpon>rptBCThuLao_KQ_CT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="rptBCThuLao_TH.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="rptBCThuLao_TH.designer.cs">
+      <DependentUpon>rptBCThuLao_TH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="rptBCThuLao_XN_CT.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="rptBCThuLao_XN_CT.designer.cs">
+      <DependentUpon>rptBCThuLao_XN_CT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="rptBCTT_XN_CT.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="rptBCTT_XN_CT.designer.cs">
+      <DependentUpon>rptBCTT_XN_CT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="rptKQFNA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="rptKQFNA.designer.cs">
+      <DependentUpon>rptKQFNA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="rptKQPAP.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="rptKQPAP.designer.cs">
+      <DependentUpon>rptKQPAP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="rptPhieuKQ.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="rptPhieuKQ.designer.cs">
+      <DependentUpon>rptPhieuKQ.cs</DependentUpon>
+    </Compile>
+    <Compile Include="XtraReport1.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="XtraReport1.Designer.cs">
+      <DependentUpon>XtraReport1.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BUS\BUS.csproj">
+      <Project>{52F8BCD5-D9BD-43FC-8922-5636A759B02D}</Project>
+      <Name>BUS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DTO\DTO.csproj">
+      <Project>{5B3C850D-C408-4DDF-BD98-5A5B1BCAA533}</Project>
+      <Name>DTO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Chemistry_laboratory.ico" />
+    <Content Include="images\add.png" />
+    <Content Include="images\API.png" />
+    <Content Include="images\camera.png" />
+    <Content Include="images\check.png" />
+    <Content Include="images\chemistry.png" />
+    <Content Include="images\close.png" />
+    <Content Include="images\dropper.png" />
+    <Content Include="images\erythrocytes.png" />
+    <Content Include="images\exit.png" />
+    <Content Include="images\find-32.png" />
+    <Content Include="images\find.png" />
+    <Content Include="images\hotkey.png" />
+    <Content Include="images\logo.png" />
+    <Content Include="images\next.png" />
+    <Content Include="images\paly.png" />
+    <Content Include="images\pass.png" />
+    <Content Include="images\pen.png" />
+    <Content Include="images\plastic.png" />
+    <Content Include="images\play.png" />
+    <Content Include="images\prev.png" />
+    <Content Include="images\printer.png" />
+    <Content Include="images\right-arrow.png" />
+    <Content Include="images\save.png" />
+    <Content Include="images\user.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
